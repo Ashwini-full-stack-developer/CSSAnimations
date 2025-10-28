@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+         *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before{
+            position: absolute;
+            width: min(1400px, 90vw);
+            top: 10%;
+            left: 50%;
+            height: 90%;
+            transform: translateX(-50%);
+            content: '';
+            background-image: url(images/bg.png);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: top center;
+            pointer-events: none;
+        }*/
+        body{
+            background-image: url("https://media2.tokyodisneyresort.jp/home/topics/event/summer2025/ticket_02.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .banner{
+            width: 100%;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .banner .slider{
+            position: absolute;
+            width: 200px;
+            height: 250px;
+            top: 10%;
+            left: calc(50% - 100px);
+            transform-style: preserve-3d;
+            transform: perspective(1000px);
+            animation: autoRun 20s linear infinite;
+            z-index: 2;
+        }
+        @keyframes autoRun{
+            from{
+                transform: perspective(1000px) rotateX(-16deg) rotateY(0deg);
+            }to{
+                transform: perspective(1000px) rotateX(-16deg) rotateY(360deg);
+            }
+        }
+
+        .banner .slider .item{
+            position: absolute;
+            inset: 0 0 0 0;
+            transform: 
+                rotateY(calc( (var(--position) - 1) * (360 / var(--quantity)) * 1deg))
+                translateZ(400px);
+            }
+        .banner .slider .item img{
+            width: 100%;
+            height: 100%;
+             object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="slider" style="--quantity:10">
+            <div class="item" style="--position: 1"><img src="https://u-mercari-images.mercdn.net/photos/m58018916144_1.jpg" alt="Their is an image" /></div>
+            <div class="item" style="--position: 2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6_-op72AuVGqdsVvGH8uEZPQUpe3rTUd7rZHK_AzeX3OP0xXsLKtvtxzgv-6F3F2HMGE&usqp=CAU" alt="Their is an image" /></div>
+            <div class="item" style="--position: 3"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlq5P1GTZ7wCFmE0ZJNecwdKF0JT1NbIMlkYNMq6z9TZDAQyRU_eh0JCq145k1SZ79IMg&usqp=CAU" alt="Their is an image" /></div>
+            <div class="item" style="--position: 4"><img src="https://i.pinimg.com/736x/0c/df/f4/0cdff448b4546f1fe49d5573bbfdfdfe.jpg" alt="Their is an image" /></div>
+            <div class="item" style="--position: 5"><img src="https://i.pinimg.com/736x/01/95/d5/0195d52d5669fe9a29afd35b3df4c4e6.jpg" alt="Their is an image" /></div>
+            <div class="item" style="--position: 6"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3nNbQbPNe7xqczkZ-Dw-DiGlN6-odegUXFQPQPMhzjSwiua1ISkAXrCa-efT2rLVOhlI&usqp=CAU" alt="Their is an image" /></div>
+            <div class="item" style="--position: 7"><img src="https://www.silverpetticoatreview.com/wp-content/uploads/2015/06/tangled_rapunzel.jpg" alt="Their is an image" /></div>
+            <div class="item" style="--position: 8"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8wf8eUFcIc6A4sNrVJwAHUPz7SKJxOaoXfEtLBBJvFYao2P0_XYwJn9BYG2VqdcUWd8&usqp=CAU" alt="Their is an image" /></div>
+            <div class="item" style="--position: 9"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25k0fXxdxhGmpt7BTsjFn3Ybd5nmIaaddPkJ0VFR5r3vlj8SdG1ZF9osooLn5JvcEhXs&usqp=CAU" alt="Their is an image" /></div>
+            <div class="item" style="--position: 10"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQVVkNVq8ikbIWlGgngDfhtY0LaiVnaYKhBHuQNzBgFjODen8L0HS6MeyFATOGblLROLI&usqp=CAU" alt="Their is an image" /></div>
+        </div>
+        
+    </div>
+</body>
+</html>
